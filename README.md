@@ -2,7 +2,7 @@
 
 Chrome extension that claims every **FREE** Fortnite Item Shop item row by row — for Pirate Shop Access. One click, never spends V-Bucks.
 
-![Plunder Bot](screenshot.png)
+
 
 ## Install
 
@@ -16,15 +16,16 @@ Chrome extension that claims every **FREE** Fortnite Item Shop item row by row �
 
 ## How it works
 
-- Claims only items that show **FREE** on your account (you need active Pirate Shop Access).
-- Goes row by row, top to bottom, finishing each row before scrolling.
-- Re-checks the purchase panel before confirming — if any V-Bucks price appears, it aborts that item.
-- **Fast** mode is on by default; **Safe** mode is slower with human-like breaks.
-- **Stop** stops immediately. **Minimize** shrinks the panel to an icon.
-- Runs only in your own logged-in browser. No password, no account token, nothing is sent anywhere.
+* Claims only items that show **FREE** on your account (you need active Pirate Shop Access).
+* Goes row by row, top to bottom, finishing each row before scrolling.
+* Re-checks the purchase panel before confirming — if any V-Bucks price appears, it aborts that item.
+* **Fast** mode is on by default; **Safe** mode is slower with human-like breaks.
+* **Stop** stops immediately. **Minimize** shrinks the panel to an icon.
+* Runs only in your own logged-in browser. No password, no account token, nothing is sent anywhere.
 
 ## Note
 
 This is a personal automation tool. Epic's terms prohibit automation, so use it at your own risk — no bot is 100% ban-proof.
 
 ⭐ If this saved you time, consider starring the repo!
+

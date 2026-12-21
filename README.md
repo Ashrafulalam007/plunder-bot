@@ -1,38 +1,30 @@
-# Plunder Bot v2.9 — Claim All Free
+# Plunder Bot
 
-A Chrome extension for the Fortnite web Item Shop. If your **Pirate Shop
-Access** is active, one click claims every item that shows **FREE**,
-row by row, top to bottom.
+Chrome extension that claims every **FREE** Fortnite Item Shop item row by row — for Pirate Shop Access. One click, never spends V-Bucks.
 
-## Requirements
-- Google Chrome on a computer (Windows/Mac)
-- Your own Epic account with Pirate Shop Access active — items must show
-  FREE in the shop. Without it, there is nothing free to claim.
+![Plunder Bot](screenshot.png)
 
-## Install (1 minute)
-1. Unzip `plunder-bot-extension.zip`.
+## Install
+
+1. Download `plunder-bot-v5.5.zip` from the **Releases** page and unzip it.
 2. Open Chrome and go to `chrome://extensions`.
 3. Turn on **Developer mode** (top right).
-4. Click **Load unpacked** and select the unzipped `plunder-bot-extension`
-   folder (the folder that contains `manifest.json`).
+4. Click **Load unpacked** and select the unzipped `plunder-bot` folder (the one containing `manifest.json`).
+5. Open https://www.fortnite.com/item-shop, sign in, and click **Claim All Free**.
 
-## Use
-1. Go to https://www.fortnite.com/item-shop and sign in.
-2. A black **Plunder Bot** panel appears at the bottom right.
-3. Click **Claim All Free**. The bot checks the first row, claims every
-   FREE item in it, then moves to the next row until the end of the shop.
-4. **Stop** works instantly. **Fast** mode is on by default; **Safe** mode
-   is slower with human-like breaks.
+> If Chrome says "Manifest file is missing", you picked the wrong folder — pick the inner folder that directly contains `manifest.json`.
 
-## Safety rules built in
-- It only clicks cards that show FREE.
-- Before confirming, it re-checks the purchase dialog: if any V-Bucks or
-  real-money price appears, it aborts that item.
-- It never asks for your password or account token and sends nothing
-  anywhere. Everything runs locally in your browser.
-- Already-owned items are skipped.
+## How it works
 
-## Notes
-- Keep the shop tab open and visible while it runs.
-- No automation is 100% risk-free with any game. This bot only clicks the
-  same buttons you would click, one by one, at a human-like pace.
+- Claims only items that show **FREE** on your account (you need active Pirate Shop Access).
+- Goes row by row, top to bottom, finishing each row before scrolling.
+- Re-checks the purchase panel before confirming — if any V-Bucks price appears, it aborts that item.
+- **Fast** mode is on by default; **Safe** mode is slower with human-like breaks.
+- **Stop** stops immediately. **Minimize** shrinks the panel to an icon.
+- Runs only in your own logged-in browser. No password, no account token, nothing is sent anywhere.
+
+## Note
+
+This is a personal automation tool. Epic's terms prohibit automation, so use it at your own risk — no bot is 100% ban-proof.
+
+⭐ If this saved you time, consider starring the repo!
